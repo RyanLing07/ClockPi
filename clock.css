@@ -1,0 +1,119 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(10, 5, 0);
+    font-family: "JetBrains Mono", "Noto Sans Symbols2", "Noto Sans Symbols", "DejaVu Sans", "Courier New", Courier, monospace;
+    font-weight: 600;
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 12vh;
+    position: relative;
+}
+
+.option {
+    color: rgb(255, 117, 18);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid rgb(255, 117, 18);
+    border-radius: 5px;
+    margin-top: -1vw;
+    margin-left: 1vw;
+    margin-right: 1vw;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    font-size: 5vw;
+    text-shadow: 0 0 10px rgb(255, 130, 40);
+    box-shadow: 0 0 10px rgb(255, 130, 40);
+}
+
+.bottomOption {
+    overflow: hidden;
+    color: rgb(255, 117, 18);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    margin-top: 0vw;
+    font-size: 6vw;
+    text-shadow: 0 0 10px rgb(255, 130, 40);
+}
+
+
+.bottomPercentOption {
+    overflow: hidden;
+        color: rgb(255, 117, 18);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    margin-top: 1vw;
+    margin-bottom: 2vw;
+    font-size: 6vw;
+    text-shadow: 0 0 10px rgb(255, 130, 40);
+}
+
+#date {
+    margin-top: -4vw;
+}
+
+.time {
+    margin-top: -1vw;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.clock {
+    pointer-events: none;
+    font-size: 30vw;
+    color: rgb(255, 117, 18);
+    text-shadow: 0 0 10px rgb(255, 130, 40);
+    text-align: center;
+    font-weight: 500;
+    align-content: center;
+    display: inline-block;
+    transform: scale(1, 1.1);
+    background-color: transparent;
+    letter-spacing: -1vw;
+    margin-top: -3vw;
+}
+
+#ampm {
+    color: rgb(255, 117, 18);
+    text-shadow: 0 0 10px rgb(255, 130, 40);
+    font-weight: 800;
+    margin-top: 15vw;
+    font-size: 7vw;
+}
+
+.settingsPanel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2vw;
+}
+
+.settingsPanel .bottomOption {
+    margin-top: -1vw;
+    margin-bottom: 3vw;
+    font-size: 5vw;
+}

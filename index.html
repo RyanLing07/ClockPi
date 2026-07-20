@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=800, height=480, initial-scale=1.0">
+    <link rel="stylesheet" href="clock.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="option" onclick="changeView('desk')">Desk</h1>
+        <h1 class="option" onclick="toggleWhiteNoise()">Noise</h1>
+        <h1 class="option" onclick="changeView('alarm')">Alarm</h1>
+        <h1 class="option" onclick="changeView('settings')">Settings</h1>
+    </div>
+    <div class="bar">
+        <div class="time">
+            <h1 class="clock" id="clock">**:**</h1><br>
+            <h1 id="ampm"></h1>
+        </div>
+        <h1 class="bottomOption" id="date">**** **</h1>
+        <h1 class="bottomOption" id="alarm">Alarm: **:**</h1>
+    </div>
+    <script src="displaySettings.js"></script>
+    <script src="common.js"></script>
+</body>
+</html>

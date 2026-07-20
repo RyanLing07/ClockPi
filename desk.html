@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=800, height=480, initial-scale=1.0">
+    <link rel="stylesheet" href="desk.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="option" onclick="changeView('sleep')">Sleep</h1>
+        <h1 class="option" onclick="toggleWhiteNoise()">Noise</h1>
+        <h1 class="option" onclick="changeView('alarm')">Alarm</h1>
+        <h1 class="option" onclick="changeView('settings')">Settings</h1>
+    </div>
+    <div class="seperatorCont">
+        <div class="left">
+            <div class="time">
+                <h1 class="clock" id="clock">**:**</h1><br>
+                <h1 id="ampm"></h1>
+            </div>
+            <h1 class="bottomOption" id="date">**** **</h1>
+            <h1 class="bottomOption" id="alarm">Alarm: **:**</h1>
+        </div>
+        <div class="middle">
+            <p class="bottomOption">|<br>|<br>|<br>|<br>|<br>|<br>|<br>|<br>|<br>|<br>|<br>|<br>|<br>|<br>|</p>
+        </div>
+        <div class="right">
+            <h1 class="rightOption" id="weatheremote"> -----</h1>
+            <h1 class="rightOption" id="dayweather">--* --* --*</h1>
+            <h1 class="rightOption" id="mid">__________</h1>
+            <pre class="ascii-deco">
+     _\_/_
+    / { } \
+    |[^_^]| //
+  ==========
+/   |  \/  |  \
+</pre>
+        </div>
+    </div>
+    <script src="displaySettings.js"></script>
+    <script src="common.js"></script>
+    <script src="desk.js"></script>
+</body>
+</html>
