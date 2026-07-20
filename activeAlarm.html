@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=800, height=480, initial-scale=1.0">
+    <link rel="stylesheet" href="clock.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="option" onclick="snooze()">-----SNOOZE!-----</h1>
+        <h1 class="option" onclick="desk()">----END----</h1>
+    </div>
+    <div class="time" id="time">
+        <h1 class="clock" id="Hour">00</h1>
+        <h1 class="clock" id="BETWEEN">:</h1>
+        <h1 class="clock" id="Minute">00</h1>
+        <div>
+            <h1 id="ampm">**</h1>
+        </div>
+    </div>
+    <div id="date">
+        <h1 class="bottomOption" id="text">---Its time to wake up!---</h1>
+        <h1 class="bottomOption" id="text2">today will be a great day!</h1>
+    </div>
+    <script src="displaySettings.js"></script>
+    <script src="activeAlarm.js"></script>
+</body>
+</html>

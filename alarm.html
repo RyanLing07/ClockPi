@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=800, height=480, initial-scale=1.0">
+    <link rel="stylesheet" href="clock.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="option" onclick="changeAlarm()">Change</h1>
+        <h1 class="option" onclick="moveAlarm()">Move</h1>
+        <h1 class="option" onclick="saveAlarm()">Confirm</h1>
+    </div>
+    <div class="time" id="time">
+        <h1 class="clock" id="Hour">00</h1>
+        <h1 class="clock" id="BETWEEN">:</h1>
+        <h1 class="clock" id="Minute">00</h1>
+        <div>
+            <h1 id="ampm">**</h1>
+        </div>
+    </div>
+    <div id="date">
+        <h1 class="bottomOption">/--☀︎------------⋆.˚｡𖦹˙--\</h1>
+        <h1 class="bottomOption">\----⋆｡°✩------⏾--------/</h1>
+    </div>
+    <script src="displaySettings.js"></script>
+    <script src="alarm.js"></script>
+</body>
+</html>
